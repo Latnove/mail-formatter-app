@@ -1,0 +1,173 @@
+.form {
+	width: 700px;
+	max-height: 90vh;
+	aspect-ratio: calc(800 / 686);
+	background-color: #fff;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+	border-radius: 30px;
+	display: flex;
+	flex-direction: column;
+	position: relative;
+}
+
+.formContainer,
+.formBottom {
+	padding: 20px 30px 0;
+}
+
+.formContainer {
+	display: flex;
+	flex-direction: column;
+}
+
+.files {
+	max-height: 76px;
+	width: fit-content;
+	overflow: hidden;
+}
+
+.fileList {
+	padding-right: 20px;
+	overflow-y: scroll;
+}
+
+.top {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	align-items: center;
+	height: 20px;
+	margin-bottom: 10px;
+}
+
+.inputContainer {
+	border-bottom: 2px solid #f2f2f2;
+	position: relative;
+	padding: 5px 0;
+}
+
+.input {
+	width: 100%;
+	border: none;
+	background: none;
+	outline: none;
+	font-size: 16px;
+	color: #252525;
+	font-weight: 600;
+	padding: 0;
+	line-height: 1;
+	padding: 15px 0;
+}
+
+.input::placeholder {
+	color: #989898;
+	font-weight: initial;
+}
+
+.inputTitleConteiner {
+	position: relative;
+}
+
+.leftLength {
+	position: absolute;
+	top: 50%;
+	right: 0;
+	transform: translateY(-50%);
+	font-weight: 600;
+	background-color: #f2f2f2;
+	color: #8c8c8c;
+	font-size: 14px;
+	padding: 2px 8px;
+	border-radius: 8px;
+}
+
+.contentEditableContainer {
+	padding: 15px 0;
+	overflow-y: hidden;
+	flex: 1;
+}
+
+.contentEditableContainer {
+	padding: 20px 30px 15px;
+}
+
+.contentEditable {
+	height: 100%;
+	border: none;
+	outline: none;
+	font-size: 16px;
+	overflow-y: scroll;
+}
+
+.formBottom {
+	padding-top: 20px;
+	padding-bottom: 20px;
+	background-color: #f8f8f8;
+}
+
+.formBottomContainer {
+	display: flex;
+	align-items: center;
+	gap: 5px;
+	justify-content: space-between;
+}
+
+.more {
+	margin-right: auto;
+}
+
+.sendButton {
+	margin-left: 10px;
+}
+
+.emoji {
+	position: absolute;
+	bottom: 100%;
+	left: 50%;
+	transform: translate(-50%, -10px);
+}
+
+.files {
+	padding-top: 0;
+}
+
+.list {
+	position: absolute;
+	bottom: 100%;
+	left: 50%;
+	transform: translate(-50%, -10px);
+	background-color: #fff;
+	border-radius: 16px;
+	border: 1px solid #e0e0e0;
+	padding: 20px 0;
+}
+
+.template {
+	height: fit-content;
+}
+
+.template:hover {
+	color: rgb(94, 208, 123);
+}
+
+.template:hover .svg {
+	fill: rgb(94, 208, 123);
+	stroke: rgb(94, 208, 123);
+}
+
+.svg {
+	fill: #252525;
+	stroke: #252525;
+}
+
+.listContainer {
+	width: 250px;
+	height: 130px;
+
+	height: fit-content;
+	max-width: max-content;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 0 20px;
+}

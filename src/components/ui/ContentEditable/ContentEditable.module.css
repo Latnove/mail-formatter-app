@@ -1,0 +1,50 @@
+.anchor {
+	color: rgb(109, 109, 255);
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.anchor:hover,
+.anchor:hover * {
+	opacity: 0.8;
+}
+
+.contentEditable span {
+	color: inherit;
+	background-color: inherit;
+	font-weight: inherit;
+	font-style: inherit;
+	text-decoration: inherit;
+}
+
+.contentEditable h1 {
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 1.3;
+	margin-bottom: 15px;
+}
+
+.contentEditable h2 {
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 1.35;
+	margin-bottom: 15px;
+}
+
+.contentEditable h3 {
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.4;
+	margin-bottom: 10px;
+}
+
+.contentEditable p {
+	font-size: 15px;
+	line-height: 1.6;
+	margin-bottom: 10px;
+}
+
+.contentEditable a {
+	font-weight: 600;
+	text-decoration: none;
+}

@@ -1,0 +1,62 @@
+.container {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: auto;
+	position: absolute;
+	z-index: 2;
+	opacity: 0;
+	background-color: #fff;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+	border: 1px solid #eee;
+	border-radius: 7px;
+	padding: 3px;
+	transform: translate(0, 0);
+	transition:
+		transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1),
+		opacity 120ms ease;
+	gap: 8px;
+}
+
+.container.show {
+	opacity: 1;
+}
+
+.item {
+	width: auto;
+	height: 30px;
+}
+
+.item > button {
+	position: relative;
+	z-index: 2;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	padding: 5px 20px;
+	background: none;
+	width: 100%;
+	font-weight: 700;
+	border: none !important;
+	outline: none !important;
+}
+
+.editListContainer {
+	display: flex;
+	align-items: center;
+}
+
+.editListContainer:not(:last-of-type) {
+	position: relative;
+}
+
+.editListContainer:not(:last-of-type)::before {
+	content: '';
+	position: absolute;
+	top: 50%;
+	right: -5px;
+	transform: translate(-50%, -50%);
+	width: 1px;
+	height: 70%;
+	background-color: #eee;
+}

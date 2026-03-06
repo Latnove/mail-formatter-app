@@ -1,0 +1,63 @@
+.file {
+	display: flex;
+	align-items: center;
+	padding-bottom: 10px;
+}
+
+.file:hover .button {
+	transform: scale(1.02);
+}
+
+.button {
+	width: 28px;
+	height: 28px;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border-radius: 10px;
+	background-color: #fff;
+	outline: none !important;
+	border: 1px solid #989898 !important;
+	transition: all 0.3s;
+	margin-right: 10px;
+}
+
+.button:hover {
+	border-color: #ff5c60 !important;
+}
+
+.button:hover .svg {
+	fill: #ff5c60;
+	stroke: #ff5c60;
+}
+
+.button:hover + .name,
+.button:hover + .name + .size {
+	color: #ff5c60;
+}
+
+.svg {
+	fill: #989898;
+	stroke: #989898;
+	width: 60%;
+	height: 60%;
+	transition: all 0.3s;
+}
+
+.name {
+	color: #252525;
+	font-size: 15px;
+	line-height: 1;
+	margin-right: 7px;
+	transition: all 0.3s;
+}
+
+.size {
+	color: #949494;
+	font-size: 14px;
+	text-transform: lowercase;
+	font-weight: 600;
+	line-height: 1;
+	transition: all 0.3s;
+}

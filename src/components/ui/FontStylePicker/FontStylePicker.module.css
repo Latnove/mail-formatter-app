@@ -1,0 +1,19 @@
+.button {
+	padding: 0 !important;
+}
+
+.button svg {
+	fill: #7a7a7a;
+	stroke: #7a7a7a;
+}
+
+.button:hover,
+.activeButton {
+	background-color: #eee !important;
+}
+
+.button:hover svg,
+.activeButton svg {
+	fill: #111;
+	stroke: #111;
+}

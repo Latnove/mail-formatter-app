@@ -1,0 +1,15 @@
+.button {
+	width: 14px;
+	height: 14px;
+	background-color: gray;
+	border-radius: 50%;
+	transition: all 0.3s;
+	border: none;
+	outline: none;
+	padding: 0;
+}
+
+.button:hover {
+	width: 16px;
+	height: 16px;
+}

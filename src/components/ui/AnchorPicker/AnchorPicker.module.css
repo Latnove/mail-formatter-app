@@ -1,0 +1,74 @@
+.select {
+	position: relative;
+}
+
+:global(.active) .input {
+	opacity: 1;
+	visibility: visible;
+	transition: all 0.3s;
+}
+
+.input {
+	background-color: #fff;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+	border: 1px solid #eee;
+	border-radius: 7px;
+	position: absolute;
+	left: 50%;
+	bottom: 100%;
+	transform: translate(-50%, -7px);
+	opacity: 0;
+	visibility: hidden;
+	padding: 6px 10px;
+	font-size: 13px;
+	color: #252525;
+	line-height: 1;
+	width: 200px;
+	overflow-x: scroll;
+	outline: none !important;
+}
+
+.input:focus {
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+	border: 1px solid #585858;
+}
+
+.button {
+	padding: 0 10px !important;
+}
+
+.button svg {
+	fill: #7a7a7a;
+	stroke: #7a7a7a;
+}
+
+.button:hover,
+.activeButton,
+:global(.active) .button {
+	background-color: #eee !important;
+}
+
+.button:hover svg,
+.activeButton svg,
+:global(.active) svg {
+	fill: #111;
+	stroke: #111;
+}
+
+.svgContainer {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.arrow {
+	width: 10px !important;
+	height: 10px !important;
+	transition: all 0.3s;
+}
+
+.button:hover .arrow,
+.activeButton .arrow,
+:global(.active) .arrow {
+	transform: rotate(180deg) !important;
+}
